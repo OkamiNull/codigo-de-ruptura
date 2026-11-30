@@ -1,0 +1,48 @@
+export const configSite = {
+  nomeSite: 'ROMPENDO PRECONCEITO COM CÓDIGO',
+  subtituloSite: 'MEMÓRIA, DENÚNCIA E ENFRENTAMENTO AO PRECONCEITO NA TECNOLOGIA',
+  etiquetaEdicao: 'ARQUIVO HISTÓRICO & OBSERVATÓRIO TECH',
+  ano: 2026,
+  itensNavegacao: [
+    {
+      id: 'inicio',
+      codigo: '00',
+      rotulo: 'Início',
+      caminho: '/',
+      destaque: 'lime',
+      resumo: 'Manifesto & Propósito',
+    },
+    {
+      id: 'misoginia',
+      codigo: '01',
+      rotulo: 'Misoginia',
+      caminho: '/misoginia',
+      destaque: 'red',
+      resumo: 'Stephanie Shirley',
+    },
+    {
+      id: 'homofobia',
+      codigo: '02',
+      rotulo: 'Homofobia',
+      caminho: '/homofobia',
+      destaque: 'lime',
+      resumo: 'Alan Turing',
+    },
+    {
+      id: 'racismo',
+      codigo: '03',
+      rotulo: 'Racismo',
+      caminho: '/racismo',
+      destaque: 'red',
+      resumo: 'Katherine Johnson',
+    },
+    {
+      id: 'transfobia',
+      codigo: '04',
+      rotulo: 'Transfobia',
+      caminho: '/transfobia',
+      destaque: 'lime',
+      resumo: 'Lynn Conway',
+    },
+  ],
+};
